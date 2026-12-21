@@ -1,0 +1,10 @@
+name: ara3603
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Compass & Bearings Elevation & Effort Estimator — estimates effort for compass legs with a Naismith-style model: time, climb per km, effort score and energy (ARA 3603, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3603:
+    main: src/main.cr
